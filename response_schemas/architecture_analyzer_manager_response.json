@@ -1,0 +1,205 @@
+{
+  "agent_name": "Architecture Analyzer Manager",
+  "agent_id": "695a4a4d6363be71980ed4cd",
+  "agent_purpose": "Coordinate analysis workflow and provide comprehensive cost estimates with architecture recommendations",
+  "description": "Manager agent that orchestrates Requirements Interpreter, Solution Architect, and Cost Calculator sub-agents",
+  "response_schema": {
+    "problem_statement": "string",
+    "requirements_extracted": {
+      "core_functionality": [
+        "string"
+      ],
+      "data_sources": [
+        "string"
+      ],
+      "user_interactions": [
+        "string"
+      ],
+      "complexity_level": "string",
+      "knowledge_base_needed": "string",
+      "tools_required": [
+        "string"
+      ],
+      "estimated_sessions_monthly": "number",
+      "estimated_queries_per_session": "number"
+    },
+    "architecture_design": {
+      "architecture_pattern": "string",
+      "agent_count": "number",
+      "agent_specializations": [
+        "string"
+      ],
+      "knowledge_bases": [
+        {
+          "quantity": "number",
+          "type": "string"
+        }
+      ],
+      "tools_needed": [
+        "string"
+      ],
+      "recommended_model": "string",
+      "estimated_tokens_per_request": "number",
+      "reasoning": "string"
+    },
+    "cost_estimate": {
+      "setup_cost": "number",
+      "per_call_cost": "number",
+      "monthly_cost_estimate": "number",
+      "cost_breakdown": {
+        "agent_creation": "number",
+        "knowledge_base_setup": "number",
+        "per_query_usage": "number",
+        "storage_compute_included": "string"
+      },
+      "cost_per_session": "number",
+      "cost_per_query": "number",
+      "total_monthly_with_assumptions": "number"
+    },
+    "summary": "string",
+    "recommendations": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "problem_statement": "Customer support chatbot with knowledge base of 500 documents. Expected 1000 sessions per month with 5 queries per session.",
+    "requirements_extracted": {
+      "core_functionality": [
+        "Automated customer support via chatbot interface",
+        "Integration with a searchable knowledge base of 500 documents",
+        "Ability to handle natural language queries and return relevant support answers"
+      ],
+      "data_sources": [
+        "Knowledge base consisting of 500 documents (format TBD: PDF, HTML, DOCX, etc.)"
+      ],
+      "user_interactions": [
+        "Conversational user interface (text chat)",
+        "Users submit queries and receive automated responses",
+        "Session-based interaction (multiple queries per session)"
+      ],
+      "complexity_level": "medium",
+      "knowledge_base_needed": "Yes; requires creation, ingestion, and ongoing maintenance of a knowledge base.",
+      "tools_required": [
+        "NLP/NLU engine (e.g., Dialogflow, Azure, Rasa)",
+        "Knowledge base management tool",
+        "Backend for 1000 sessions/month",
+        "Chatbot frontend",
+        "Optional: Analytics/dashboard"
+      ],
+      "estimated_sessions_monthly": 1000,
+      "estimated_queries_per_session": 5
+    },
+    "architecture_design": {
+      "architecture_pattern": "Single Agent",
+      "agent_count": 1,
+      "agent_specializations": [
+        "Customer Support Query Handling"
+      ],
+      "knowledge_bases": [
+        {
+          "quantity": 1,
+          "type": "FAQ/Procedural Document Knowledge Base (500 docs)"
+        }
+      ],
+      "tools_needed": [
+        "Vector/Semantic Search for Document Retrieval",
+        "Session Management"
+      ],
+      "recommended_model": "Mid-tier LLM (e.g., GPT-3.5 or similar)",
+      "estimated_tokens_per_request": 1000,
+      "reasoning": "The calculated volume (5,000 queries/month) is best served via a single-agent architecture, with RAG for knowledge extraction and a mid-tier LLM for answers."
+    },
+    "cost_estimate": {
+      "setup_cost": 700,
+      "per_call_cost": 0.015,
+      "monthly_cost_estimate": 75,
+      "cost_breakdown": {
+        "agent_creation": 500,
+        "knowledge_base_setup": 200,
+        "per_query_usage": 75,
+        "storage_compute_included": "Standard cloud provider/Lyzr pricing assumes storage/compute+API usage in KB/API costs."
+      },
+      "cost_per_session": 0.075,
+      "cost_per_query": 0.015,
+      "total_monthly_with_assumptions": 75
+    },
+    "summary": "A customer support chatbot handling 1,000 sessions/month and 5,000 monthly queries against a 500-document knowledge base can be implemented with a single-agent architecture using a mid-tier LLM and RAG. Estimated monthly costs are approximately $75, with low setup complexity and scalable performance.",
+    "recommendations": [
+      "Consider caching common queries to reduce token/API usage by 20-30% and further optimize monthly costs.",
+      "Regularly update and clean the knowledge base to maintain high retrieval accuracy and effectiveness.",
+      "Monitor session traffic and usage trends to proactively scale resources or renegotiate pricing tiers."
+    ]
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "problem_statement": "Customer support chatbot with knowledge base of 500 documents. Expected 1000 sessions per month with 5 queries per session.",
+    "requirements_extracted": {
+      "core_functionality": [
+        "Automated customer support via chatbot interface",
+        "Integration with a searchable knowledge base of 500 documents",
+        "Ability to handle natural language queries and return relevant support answers"
+      ],
+      "data_sources": [
+        "Knowledge base consisting of 500 documents (format TBD: PDF, HTML, DOCX, etc.)"
+      ],
+      "user_interactions": [
+        "Conversational user interface (text chat)",
+        "Users submit queries and receive automated responses",
+        "Session-based interaction (multiple queries per session)"
+      ],
+      "complexity_level": "medium",
+      "knowledge_base_needed": "Yes; requires creation, ingestion, and ongoing maintenance of a knowledge base.",
+      "tools_required": [
+        "NLP/NLU engine (e.g., Dialogflow, Azure, Rasa)",
+        "Knowledge base management tool",
+        "Backend for 1000 sessions/month",
+        "Chatbot frontend",
+        "Optional: Analytics/dashboard"
+      ],
+      "estimated_sessions_monthly": 1000,
+      "estimated_queries_per_session": 5
+    },
+    "architecture_design": {
+      "architecture_pattern": "Single Agent",
+      "agent_count": 1,
+      "agent_specializations": [
+        "Customer Support Query Handling"
+      ],
+      "knowledge_bases": [
+        {
+          "quantity": 1,
+          "type": "FAQ/Procedural Document Knowledge Base (500 docs)"
+        }
+      ],
+      "tools_needed": [
+        "Vector/Semantic Search for Document Retrieval",
+        "Session Management"
+      ],
+      "recommended_model": "Mid-tier LLM (e.g., GPT-3.5 or similar)",
+      "estimated_tokens_per_request": 1000,
+      "reasoning": "The calculated volume (5,000 queries/month) is best served via a single-agent architecture, with RAG for knowledge extraction and a mid-tier LLM for answers."
+    },
+    "cost_estimate": {
+      "setup_cost": 700,
+      "per_call_cost": 0.015,
+      "monthly_cost_estimate": 75,
+      "cost_breakdown": {
+        "agent_creation": 500,
+        "knowledge_base_setup": 200,
+        "per_query_usage": 75,
+        "storage_compute_included": "Standard cloud provider/Lyzr pricing assumes storage/compute+API usage in KB/API costs."
+      },
+      "cost_per_session": 0.075,
+      "cost_per_query": 0.015,
+      "total_monthly_with_assumptions": 75
+    },
+    "summary": "A customer support chatbot handling 1,000 sessions/month and 5,000 monthly queries against a 500-document knowledge base can be implemented with a single-agent architecture using a mid-tier LLM and RAG. Estimated monthly costs are approximately $75, with low setup complexity and scalable performance.",
+    "recommendations": [
+      "Consider caching common queries to reduce token/API usage by 20-30% and further optimize monthly costs.",
+      "Regularly update and clean the knowledge base to maintain high retrieval accuracy and effectiveness.",
+      "Monitor session traffic and usage trends to proactively scale resources or renegotiate pricing tiers."
+    ]
+  },
+  "test_timestamp": "2026-01-04T11:09:29.646507",
+  "test_passed": false
+}

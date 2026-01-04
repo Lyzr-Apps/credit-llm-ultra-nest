@@ -1,0 +1,57 @@
+{
+  "agent_name": "Cost Calculator Agent",
+  "agent_id": "695a4a476363be71980ed4cc",
+  "agent_purpose": "Calculate costs using Lyzr pricing model",
+  "description": "Sub-agent that calculates pricing and costs",
+  "response_schema": {
+    "setup_cost": "number",
+    "per_call_cost": "number",
+    "monthly_cost_estimate": "number",
+    "cost_breakdown": {
+      "agents": "number",
+      "knowledge_bases": "number",
+      "tool_integrations": "number",
+      "total_setup": "number",
+      "per_call_costs": "number",
+      "monthly_usage_costs": "number"
+    },
+    "cost_per_session": "number",
+    "cost_per_query": "number",
+    "total_monthly_with_assumptions": "number"
+  },
+  "example_response": {
+    "setup_cost": 2100,
+    "per_call_cost": 0.02,
+    "monthly_cost_estimate": 320,
+    "cost_breakdown": {
+      "agents": 1100,
+      "knowledge_bases": 400,
+      "tool_integrations": 450,
+      "total_setup": 2100,
+      "per_call_costs": 0.02,
+      "monthly_usage_costs": 320
+    },
+    "cost_per_session": 0.16,
+    "cost_per_query": 0.02,
+    "total_monthly_with_assumptions": 320
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "setup_cost": 2100,
+    "per_call_cost": 0.02,
+    "monthly_cost_estimate": 320,
+    "cost_breakdown": {
+      "agents": 1100,
+      "knowledge_bases": 400,
+      "tool_integrations": 450,
+      "total_setup": 2100,
+      "per_call_costs": 0.02,
+      "monthly_usage_costs": 320
+    },
+    "cost_per_session": 0.16,
+    "cost_per_query": 0.02,
+    "total_monthly_with_assumptions": 320
+  },
+  "test_timestamp": "2026-01-04T11:09:38.250076",
+  "test_passed": false
+}

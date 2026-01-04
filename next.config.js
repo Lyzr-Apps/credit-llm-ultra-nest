@@ -44,6 +44,12 @@ const nextConfig = {
       },
     ]
   },
+
+  // Skip static generation for problematic pages
+  onDemandEntries: {
+    maxInactiveAge: 15000,
+    pagesBufferLength: 2,
+  },
 }
 
 module.exports = nextConfig

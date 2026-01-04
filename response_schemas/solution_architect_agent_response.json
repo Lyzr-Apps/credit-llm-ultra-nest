@@ -1,0 +1,73 @@
+{
+  "agent_name": "Solution Architect Agent",
+  "agent_id": "695a4a476363be71980ed4cb",
+  "agent_purpose": "Design optimal AI agent architecture based on requirements",
+  "description": "Sub-agent that designs solution architectures",
+  "response_schema": {
+    "architecture_pattern": "string",
+    "agent_count": "number",
+    "agent_specializations": [
+      "string"
+    ],
+    "knowledge_bases": [
+      "string"
+    ],
+    "tools_needed": [
+      "string"
+    ],
+    "recommended_model": "string",
+    "estimated_tokens_per_request": "number",
+    "reasoning": "string"
+  },
+  "example_response": {
+    "architecture_pattern": "Manager-Subagent",
+    "agent_count": 4,
+    "agent_specializations": [
+      "Workflow Manager (orchestrates all steps and coordination)",
+      "Document Processor (extracts, analyzes, and formats content)",
+      "Email Notification Agent (prepares and dispatches emails)",
+      "Database Storage Agent (manages and verifies data storage)"
+    ],
+    "knowledge_bases": [
+      "Document schema and content understanding",
+      "Notification templates and rules",
+      "Database schema and connectivity configuration"
+    ],
+    "tools_needed": [
+      "Optical Character Recognition (if including scanned documents)",
+      "Email sending integration (SMTP, SendGrid, etc.)",
+      "Database read/write connectors (SQL/NoSQL depending on stack)",
+      "Logging and error handling modules"
+    ],
+    "recommended_model": "Advanced (e.g., GPT-4 or equivalent with high context window)",
+    "estimated_tokens_per_request": 4000,
+    "reasoning": "The workflow requires multiple dependent and specialized tasks, making the Manager-Subagent pattern best suited for orchestration and modularity. Each part (document processing, email, storage) benefits from dedicated agents for scalability and maintainability. Integrations with external systems (email, database) and the need for knowledge about documents and templates increase complexity. Advanced models are recommended due to the high complexity and context size."
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "architecture_pattern": "Manager-Subagent",
+    "agent_count": 4,
+    "agent_specializations": [
+      "Workflow Manager (orchestrates all steps and coordination)",
+      "Document Processor (extracts, analyzes, and formats content)",
+      "Email Notification Agent (prepares and dispatches emails)",
+      "Database Storage Agent (manages and verifies data storage)"
+    ],
+    "knowledge_bases": [
+      "Document schema and content understanding",
+      "Notification templates and rules",
+      "Database schema and connectivity configuration"
+    ],
+    "tools_needed": [
+      "Optical Character Recognition (if including scanned documents)",
+      "Email sending integration (SMTP, SendGrid, etc.)",
+      "Database read/write connectors (SQL/NoSQL depending on stack)",
+      "Logging and error handling modules"
+    ],
+    "recommended_model": "Advanced (e.g., GPT-4 or equivalent with high context window)",
+    "estimated_tokens_per_request": 4000,
+    "reasoning": "The workflow requires multiple dependent and specialized tasks, making the Manager-Subagent pattern best suited for orchestration and modularity. Each part (document processing, email, storage) benefits from dedicated agents for scalability and maintainability. Integrations with external systems (email, database) and the need for knowledge about documents and templates increase complexity. Advanced models are recommended due to the high complexity and context size."
+  },
+  "test_timestamp": "2026-01-04T11:09:36.466094",
+  "test_passed": false
+}
